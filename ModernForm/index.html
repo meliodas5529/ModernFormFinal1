@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModernForm Architecture</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Красивый скроллбар -->
+    <div class="scroll-progress"></div>
+    <div class="scroll-decoration">
+        <div class="scroll-shape"></div>
+    </div>
+
+    <div class="grid-background"></div>
+
+    <header class="main-header">
+        <div class="header-bg-shape"></div>
+        <nav class="asymmetric-nav">
+            <div class="nav-left">
+                <div class="logo">
+                    <span class="logo-shape">△</span>
+                    ModernForm
+                </div>
+            </div>
+            <div class="nav-center">
+                <a href="#projects" class="nav-link" data-number="01">Проекты</a>
+                <a href="#services" class="nav-link" data-number="02">Услуги</a>
+                <a href="#about" class="nav-link" data-number="03">О нас</a>
+            </div>
+            <div class="nav-right">
+                <button class="menu-hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-diagonal"></div>
+        <div class="hero-content">
+            <div class="hero-year">2024</div>
+            <h1 class="hero-title">
+                <span class="title-line">Архитектура</span>
+                <span class="title-line">как искусство</span>
+                <span class="title-line">пространства</span>
+            </h1>
+            <div class="hero-scroll">
+                <div class="scroll-line"></div>
+                <span>Scroll</span>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-frame">
+                <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Архитектурный проект">
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title">О нас</h2>
+        <div class="tabs">
+            <div class="tab active" data-tab="history">История</div>
+            <div class="tab" data-tab="philosophy">Философия</div>
+            <div class="tab" data-tab="approach">Подход</div>
+        </div>
+        <div class="tab-content active" id="history">
+            <p class="about-text">
+                ModernForm Architecture основано в 2010 году с целью создания инновационных архитектурных решений, 
+                которые объединяют функциональность, эстетику и устойчивость. За годы работы мы реализовали более 
+                200 проектов по всему миру, от частных резиденций до крупных коммерческих комплексов.
+            </p>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-number">14</span>
+                    <span class="stat-label">Лет опыта</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">200+</span>
+                    <span class="stat-label">Проектов</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">25</span>
+                    <span class="stat-label">Наград</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">15</span>
+                    <span class="stat-label">Стран</span>
+                </div>
+            </div>
+        </div>
+        <div class="tab-content" id="philosophy">
+            <p class="about-text">
+                Наша философия основана на принципе "форма следует за функцией", но с современным подходом, 
+                где форма также следует за эмоцией. Мы создаем пространства, которые не только эффективно 
+                выполняют свои задачи, но и вдохновляют, удивляют и улучшают качество жизни.
+            </p>
+        </div>
+        <div class="tab-content" id="approach">
+            <p class="about-text">
+                Наш подход к проектированию сочетает традиционные методы с передовыми технологиями. 
+                Мы используем параметрическое проектирование, BIM-моделирование и устойчивые материалы 
+                для создания архитектуры, которая отвечает вызовам современности и смотрит в будущее.
+            </p>
+        </div>
+    </section>
+
+    <section class="portfolio" id="projects">
+        <h2 class="section-title">Портфолио</h2>
+        <div class="portfolio-filters">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="residential">Жилые</button>
+            <button class="filter-btn" data-filter="commercial">Коммерческие</button>
+            <button class="filter-btn" data-filter="public">Общественные</button>
+        </div>
+        <div class="masonry-grid">
+            <div class="masonry-item" data-category="residential">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" alt="Жилой комплекс">
+                    <div class="project-info">
+                        <h3>Жилой комплекс "Вертикаль"</h3>
+                        <span class="project-year">2023</span>
+                    </div>
+                    <div class="project-overlay">
+                        <button class="view-project">Смотреть проект</button>
+                    </div>
+                </div>
+            </div>
+            <div class="masonry-item" data-category="commercial">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Офисное здание">
+                    <div class="project-info">
+                        <h3>Бизнес-центр "Горизонт"</h3>
+                        <span class="project-year">2022</span>
+                    </div>
+                    <div class="project-overlay">
+                        <button class="view-project">Смотреть проект</button>
+                    </div>
+                </div>
+            </div>
+            <div class="masonry-item" data-category="public">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1571624436279-b272aff752b5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1472&q=80" alt="Музей">
+                    <div class="project-info">
+                        <h3>Музей современного искусства</h3>
+                        <span class="project-year">2021</span>
+                    </div>
+                    <div class="project-overlay">
+                        <button class="view-project">Смотреть проект</button>
+                    </div>
+                </div>
+            </div>
+            <div class="masonry-item" data-category="residential">
+                <div class="project-card">
+                    <img src="https://i.pinimg.com/originals/85/43/a1/8543a170303a1b940d064e2b2e901c78.jpg" alt="Частный дом">
+                    <div class="project-info">
+                        <h3>Частная резиденция "Скайлайн"</h3>
+                        <span class="project-year">2022</span>
+                    </div>
+                    <div class="project-overlay">
+                        <button class="view-project">Смотреть проект</button>
+                    </div>
+                </div>
+            </div>
+            <div class="masonry-item" data-category="commercial">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Торговый центр">
+                    <div class="project-info">
+                        <h3>Торговый комплекс "Плаза"</h3>
+                        <span class="project-year">2020</span>
+                    </div>
+                    <div class="project-overlay">
+                        <button class="view-project">Смотреть проект</button>
+                    </div>
+                </div>
+            </div>
+            <div class="masonry-item" data-category="public">
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Общественное здание">
+                    <div class="project-info">
+                        <h3>Городская библиотека</h3>
+                        <span class="project-year">2019</span>
+                    </div>
+                    <div class="project-overlay">
+                        <button class="view-project">Смотреть проект</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="section-title">Услуги</h2>
+        <div class="services-grid">
+            <div class="service-item">
+                <div class="service-icon hexagon">
+                    <span>01</span>
+                </div>
+                <h3>Архитектурное проектирование</h3>
+                <p>Полный цикл от концепции до реализации</p>
+            </div>
+            <div class="service-item">
+                <div class="service-icon circle">
+                    <span>02</span>
+                </div>
+                <h3>Дизайн интерьеров</h3>
+                <p>Создание гармоничных пространств</p>
+            </div>
+            <div class="service-item">
+                <div class="service-icon triangle">
+                    <span>03</span>
+                </div>
+                <h3>Ландшафтная архитектура</h3>
+                <p>Интеграция архитектуры в природную среду</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="team">
+        <h2 class="section-title">Команда</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Архитектор">
+                <div class="member-info">
+                    <h4>Алексей Петров</h4>
+                    <p>Главный архитектор</p>
+                </div>
+            </div>
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80" alt="Дизайнер">
+                <div class="member-info">
+                    <h4>Мария Иванова</h4>
+                    <p>Дизайнер интерьеров</p>
+                </div>
+            </div>
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Инженер">
+                <div class="member-info">
+                    <h4>Дмитрий Сидоров</h4>
+                    <p>Инженер-проектировщик</p>
+                </div>
+            </div>
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=761&q=80" alt="Менеджер">
+                <div class="member-info">
+                    <h4>Елена Козлова</h4>
+                    <p>Менеджер проектов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts">
+        <h2 class="section-title">Контакты</h2>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Свяжитесь с нами</h3>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <span>Москва, ул. Архитектурная, 15</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>📞</span>
+                        <span>+7 (495) 123-45-67</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>✉️</span>
+                        <span>info@modernform.ru</span>
+                    </div>
+                </div>
+                <div class="map-placeholder">
+                    <div style="width: 100%; height: 300px; background: rgba(255,255,255,0.1); display: flex; justify-content: center; align-items: center;">
+                        Интерактивная карта проектов
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h3>Оставить заявку</h3>
+                <div class="form-group">
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" placeholder="Ваше имя">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Ваш email">
+                </div>
+                <div class="form-group">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" placeholder="Ваше сообщение"></textarea>
+                </div>
+                <button class="submit-btn">Отправить</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <span class="logo-shape">△</span>
+                    ModernForm
+                </div>
+                <p class="footer-text">
+                    Архитектурное бюро, создающее инновационные пространства, 
+                    которые объединяют функциональность, эстетику и устойчивость.
+                </p>
+            </div>
+            <div class="footer-links-section">
+                <h4 class="footer-heading">Навигация</h4>
+                <ul class="footer-links">
+                    <li><a href="#projects">Проекты</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#team">Команда</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-section">
+                <h4 class="footer-heading">Услуги</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Архитектурное проектирование</a></li>
+                    <li><a href="#">Дизайн интерьеров</a></li>
+                    <li><a href="#">Ландшафтная архитектура</a></li>
+                    <li><a href="#">Консультации</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-section">
+                <h4 class="footer-heading">Контакты</h4>
+                <ul class="footer-links">
+                    <li>Москва, ул. Архитектурная, 15</li>
+                    <li>+7 (495) 123-45-67</li>
+                    <li>info@modernform.ru</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="copyright">
+                2025 ModernForm 
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/javascript/main.js"></script>
+</body>
+</html>
